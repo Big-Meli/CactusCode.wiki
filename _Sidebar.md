@@ -1,4 +1,4 @@
-### Sidebar
+### Basic Information
 ***
 * [Live edits of the non-IDE friendly code](https://repl.it/@RealMrCameron/CactusCode)
 ***
